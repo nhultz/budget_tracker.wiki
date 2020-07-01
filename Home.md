@@ -1,1 +1,2 @@
-Welcome to the budget_tracker wiki!
+# Project Architecture
+![Project Architecture](https://github.com/nhultz/budget_tracker/blob/master/docs/project_architecture.svg)
